@@ -65,7 +65,7 @@ h2 b { margin-left: auto; font-size: 15px; font-variant-numeric: tabular-nums; }
 .procs { padding-bottom: 10px; }
 .scroll { flex: 1; min-height: 0; overflow: auto; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
 table { width: 100%; border-collapse: collapse; }
-th, td { padding: 5px 8px; text-align: left; border-bottom: 1px solid var(--line); }
+th, td { padding: 4px 8px; text-align: left; border-bottom: 1px solid var(--line); }
 th { position: sticky; top: 0; background: var(--panel); font-weight: 600; color: var(--dim); font-size: 12px; }
 tbody tr:hover { background: color-mix(in srgb, var(--text) 5%, transparent); }
 .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
@@ -100,3 +100,20 @@ dialog p { margin: 0 0 8px; overflow-wrap: anywhere; }
 .actions button:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
 .actions .danger { background: var(--red); border-color: var(--red); color: #1a0508; font-weight: 600; }
 .actions .danger:hover { background: color-mix(in srgb, var(--red) 85%, white); }
+
+/* แถบเครื่องมือเหนือตาราง: ช่องค้นหา + ตัวเลือกรวมชื่อ */
+.tools { display: flex; gap: 12px; align-items: center; margin-bottom: 8px; }
+.tools input[type="search"] { flex: 1; min-width: 0; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; }
+.tools input[type="search"]::placeholder { color: var(--dim); }
+.tools input:focus-visible { outline: 2px solid var(--cyan); outline-offset: 1px; }
+.tools label { display: flex; gap: 6px; align-items: center; color: var(--dim); font-size: 12px; white-space: nowrap; cursor: pointer; }
+.tools input[type="checkbox"] { accent-color: var(--cyan); margin: 0; }
+.act span { font-size: 11px; opacity: 0.6; cursor: help; }
+.empty { margin: 24px 0; text-align: center; color: var(--dim); }
+.loading { flex-direction: column; gap: 4px; text-align: center; }
+.loading p { margin: 0; }
+.hint { display: flex; gap: 8px; align-items: flex-end; }
+.hint span { flex: 1; }
+.hint button { all: unset; cursor: pointer; padding: 2px 8px; border: 1px solid var(--line); border-radius: 6px; color: var(--dim); font-size: 11px; }
+.hint button:hover { color: var(--text); }
+.hint button:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
